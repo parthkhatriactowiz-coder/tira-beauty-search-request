@@ -22,7 +22,7 @@ def fetch_page(keyword_name, headers):
         )
         response.raise_for_status()
     except Exception as e:
-        return f"failed to download for {keyword_name}: {e}"
+        return f"failed to download"
 
     output_dir = "output"
     os.makedirs(output_dir, exist_ok=True)
